@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 # Getting started
 
 This tutorial will follow the famous [Road Traffic](https://gama-platform.github.io/wiki/RoadTrafficModel) model. Since we are interested in seeting up this model in a CityScope table, we will not be loading any shapefiles but will instead use `GAMABrix` to setup our world as a copy of the interactive area in a given CityScope table. If you are new to GAMA, we recommend you complete [the Road Traffic Model tutorial](https://gama-platform.github.io/wiki/RoadTrafficModel), before returning to this tutorial.
